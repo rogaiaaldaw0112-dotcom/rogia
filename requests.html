@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>طلبات السكن – نظام السكن الجامعي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-logo"><div class="logo-icon">🏢</div>سكن <span>الجامعة</span></div>
+    <div class="nav-links">
+      <a href="index.html">الرئيسية</a>
+      <a href="rooms.html">الغرف</a>
+      <a href="students.html">الطلاب</a>
+      <a href="requests.html" class="active">طلبات السكن</a>
+      <a href="maintenance.html">الصيانة</a>
+      <a href="auth.html" class="nav-cta">تسجيل الدخول</a>
+    </div>
+    <div class="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <div class="page-header">
+    <h1>📋 طلبات السكن</h1>
+    <p>إدارة طلبات الطلاب للسكن</p>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="filters-bar">
+        <div class="filter-group">
+          <label>الحالة</label>
+          <select id="filter-request-status">
+            <option value="">الكل</option>
+            <option value="قيد الانتظار">قيد الانتظار</option>
+            <option value="موافق">موافق</option>
+            <option value="مرفوض">مرفوض</option>
+          </select>
+        </div>
+        <button class="btn btn-primary" id="add-request-btn">➕ تقديم طلب جديد</button>
+      </div>
+
+      <div id="requests-container"></div>
+    </div>
+  </section>
+
+  <!-- مودال تقديم طلب -->
+  <div class="modal-overlay" id="request-modal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 class="modal-title">تقديم طلب سكن</h3>
+        <button class="modal-close" onclick="closeModal('request-modal')">✕</button>
+      </div>
+      <form id="request-form">
+        <div class="form-group"><label>الطالب</label>
+          <select id="request-student" required>
+            <option value="">اختر طالباً</option>
+          </select>
+        </div>
+        <div class="form-group"><label>الغرفة المطلوبة</label>
+          <select id="request-room" required>
+            <option value="">اختر غرفة</option>
+          </select>
+        </div>
+        <div class="form-group"><label>ملاحظات</label>
+          <textarea id="request-notes" rows="2"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">إرسال الطلب</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand"><div style="font-size:1.4rem;font-weight:900;color:white;">سكن <span style="color:var(--secondary);">الجامعة</span></div><p>نظام إدارة السكن الجامعي</p></div>
+      <div class="footer-col"><h4>روابط</h4><div class="footer-links"><a href="index.html">الرئيسية</a><a href="rooms.html">الغرف</a><a href="students.html">الطلاب</a><a href="requests.html">الطلبات</a><a href="maintenance.html">الصيانة</a></div></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026</span></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

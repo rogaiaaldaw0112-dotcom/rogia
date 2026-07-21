@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الصيانة – نظام السكن الجامعي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-logo"><div class="logo-icon">🏢</div>سكن <span>الجامعة</span></div>
+    <div class="nav-links">
+      <a href="index.html">الرئيسية</a>
+      <a href="rooms.html">الغرف</a>
+      <a href="students.html">الطلاب</a>
+      <a href="requests.html">طلبات السكن</a>
+      <a href="maintenance.html" class="active">الصيانة</a>
+      <a href="auth.html" class="nav-cta">تسجيل الدخول</a>
+    </div>
+    <div class="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <div class="page-header">
+    <h1>🔧 إدارة الصيانة</h1>
+    <p>تسجيل ومتابعة طلبات الصيانة</p>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="filters-bar">
+        <div class="filter-group">
+          <label>الحالة</label>
+          <select id="filter-maint-status">
+            <option value="">الكل</option>
+            <option value="جديد">جديد</option>
+            <option value="قيد الإنجاز">قيد الإنجاز</option>
+            <option value="منتهي">منتهي</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>رقم الغرفة</label>
+          <input type="text" id="search-maint-room" placeholder="مثل 101">
+        </div>
+        <button class="btn btn-primary" id="add-maint-btn">➕ تسجيل طلب صيانة</button>
+      </div>
+
+      <div id="maintenance-container"></div>
+    </div>
+  </section>
+
+  <!-- مودال إضافة صيانة -->
+  <div class="modal-overlay" id="maintenance-modal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 class="modal-title">تسجيل طلب صيانة</h3>
+        <button class="modal-close" onclick="closeModal('maintenance-modal')">✕</button>
+      </div>
+      <form id="maintenance-form">
+        <div class="form-group"><label>الغرفة</label>
+          <select id="maint-room" required>
+            <option value="">اختر غرفة</option>
+          </select>
+        </div>
+        <div class="form-group"><label>نوع العطل</label>
+          <select id="maint-issue-type" required>
+            <option value="كهرباء">كهرباء</option>
+            <option value="سباكة">سباكة</option>
+            <option value="تكييف">تكييف</option>
+            <option value="أثاث">أثاث</option>
+            <option value="أخرى">أخرى</option>
+          </select>
+        </div>
+        <div class="form-group"><label>الوصف</label>
+          <textarea id="maint-description" rows="3" required></textarea>
+        </div>
+        <div class="form-group"><label>الأولوية</label>
+          <select id="maint-priority">
+            <option value="عالية">عالية</option>
+            <option value="متوسطة" selected>متوسطة</option>
+            <option value="منخفضة">منخفضة</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">تسجيل</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand"><div style="font-size:1.4rem;font-weight:900;color:white;">سكن <span style="color:var(--secondary);">الجامعة</span></div><p>نظام إدارة السكن الجامعي</p></div>
+      <div class="footer-col"><h4>روابط</h4><div class="footer-links"><a href="index.html">الرئيسية</a><a href="rooms.html">الغرف</a><a href="students.html">الطلاب</a><a href="requests.html">الطلبات</a><a href="maintenance.html">الصيانة</a></div></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026</span></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

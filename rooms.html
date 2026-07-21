@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الغرف – نظام السكن الجامعي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-logo"><div class="logo-icon">🏢</div>سكن <span>الجامعة</span></div>
+    <div class="nav-links">
+      <a href="index.html">الرئيسية</a>
+      <a href="rooms.html" class="active">الغرف</a>
+      <a href="students.html">الطلاب</a>
+      <a href="requests.html">طلبات السكن</a>
+      <a href="maintenance.html">الصيانة</a>
+      <a href="auth.html" class="nav-cta">تسجيل الدخول</a>
+    </div>
+    <div class="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <div class="page-header">
+    <h1>🛏️ إدارة الغرف</h1>
+    <p>عرض، إضافة، تعديل، وحذف الغرف</p>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="filters-bar">
+        <div class="filter-group">
+          <label>المبنى</label>
+          <select id="filter-building">
+            <option value="">الكل</option>
+            <option value="أ">أ</option>
+            <option value="ب">ب</option>
+            <option value="ج">ج</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>النوع</label>
+          <select id="filter-type">
+            <option value="">الكل</option>
+            <option value="فردي">فردي</option>
+            <option value="مزدوج">مزدوج</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>الحالة</label>
+          <select id="filter-status">
+            <option value="">الكل</option>
+            <option value="متاحة">متاحة</option>
+            <option value="محجوزة">محجوزة</option>
+            <option value="تحت الصيانة">تحت الصيانة</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>بحث</label>
+          <input type="text" id="search-room" placeholder="رقم الغرفة أو المبنى">
+        </div>
+        <button class="btn btn-primary" id="add-room-btn">➕ إضافة غرفة</button>
+      </div>
+
+      <div class="grid" id="rooms-grid"></div>
+    </div>
+  </section>
+
+  <!-- مودال إضافة/تعديل غرفة -->
+  <div class="modal-overlay" id="room-modal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 class="modal-title" id="room-modal-title">إضافة غرفة جديدة</h3>
+        <button class="modal-close" onclick="closeModal('room-modal')">✕</button>
+      </div>
+      <form id="room-form">
+        <div class="form-row">
+          <div class="form-group"><label>المبنى</label><input type="text" id="room-building" placeholder="أ، ب، ج" required></div>
+          <div class="form-group"><label>رقم الغرفة</label><input type="text" id="room-number" placeholder="101" required></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>النوع</label>
+            <select id="room-type" required>
+              <option value="فردي">فردي</option>
+              <option value="مزدوج">مزدوج</option>
+            </select>
+          </div>
+          <div class="form-group"><label>السعة</label>
+            <select id="room-capacity" required>
+              <option value="1">1</option>
+              <option value="2">2</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>السعر (ريال)</label><input type="number" id="room-price" required></div>
+          <div class="form-group"><label>الحالة</label>
+            <select id="room-status" required>
+              <option value="متاحة">متاحة</option>
+              <option value="محجوزة">محجوزة</option>
+              <option value="تحت الصيانة">تحت الصيانة</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">حفظ</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand"><div style="font-size:1.4rem;font-weight:900;color:white;">سكن <span style="color:var(--secondary);">الجامعة</span></div><p>نظام إدارة السكن الجامعي</p></div>
+      <div class="footer-col"><h4>روابط</h4><div class="footer-links"><a href="index.html">الرئيسية</a><a href="rooms.html">الغرف</a><a href="students.html">الطلاب</a><a href="requests.html">الطلبات</a><a href="maintenance.html">الصيانة</a></div></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026</span></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

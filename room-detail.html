@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تفاصيل الغرفة – نظام السكن الجامعي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-logo"><div class="logo-icon">🏢</div>سكن <span>الجامعة</span></div>
+    <div class="nav-links">
+      <a href="index.html">الرئيسية</a>
+      <a href="rooms.html">الغرف</a>
+      <a href="students.html">الطلاب</a>
+      <a href="requests.html">طلبات السكن</a>
+      <a href="maintenance.html">الصيانة</a>
+      <a href="auth.html" class="nav-cta">تسجيل الدخول</a>
+    </div>
+    <div class="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <div class="page-header">
+    <h1>🛏️ تفاصيل الغرفة</h1>
+    <p>عرض معلومات الغرفة والطلاب وطلبات الصيانة</p>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div style="display:flex; gap:20px; flex-wrap:wrap; margin-bottom:30px;">
+        <div style="flex:1; min-width:250px; background:white; padding:24px; border-radius:var(--radius); box-shadow:var(--shadow-sm);" id="room-detail-info"></div>
+        <div style="flex:0 0 auto;">
+          <button class="btn btn-warning" id="edit-room-btn">✏️ تعديل الغرفة</button>
+          <a href="rooms.html" class="btn btn-outline">🔙 العودة</a>
+        </div>
+      </div>
+
+      <h2>👨‍🎓 الطلاب المسجلين</h2>
+      <div id="room-students" style="margin-bottom:30px;"></div>
+
+      <h2>🔧 طلبات الصيانة لهذه الغرفة</h2>
+      <div id="room-maintenance"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand"><div style="font-size:1.4rem;font-weight:900;color:white;">سكن <span style="color:var(--secondary);">الجامعة</span></div><p>نظام إدارة السكن الجامعي</p></div>
+      <div class="footer-col"><h4>روابط</h4><div class="footer-links"><a href="index.html">الرئيسية</a><a href="rooms.html">الغرف</a><a href="students.html">الطلاب</a><a href="requests.html">الطلبات</a><a href="maintenance.html">الصيانة</a></div></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026</span></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

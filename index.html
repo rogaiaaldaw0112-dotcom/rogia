@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لوحة التحكم – نظام السكن الجامعي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-logo">
+      <div class="logo-icon">🏢</div>
+      سكن <span>الجامعة</span>
+    </div>
+    <div class="nav-links">
+      <a href="index.html" class="active">الرئيسية</a>
+      <a href="rooms.html">الغرف</a>
+      <a href="students.html">الطلاب</a>
+      <a href="requests.html">طلبات السكن</a>
+      <a href="maintenance.html">الصيانة</a>
+      <a href="auth.html" class="nav-cta">تسجيل الدخول</a>
+    </div>
+    <div class="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <div class="dashboard">
+    <div class="container">
+      <h1 style="margin-bottom:30px;">📊 لوحة التحكم</h1>
+      <div class="dashboard-stats" id="stats-container">
+        <div class="stat-card info"><span class="stat-icon">🛏️</span><div class="stat-number" id="stat-rooms">0</div><div class="stat-label">إجمالي الغرف</div></div>
+        <div class="stat-card success"><span class="stat-icon">👨‍🎓</span><div class="stat-number" id="stat-students">0</div><div class="stat-label">الطلاب المسجلين</div></div>
+        <div class="stat-card warning"><span class="stat-icon">📋</span><div class="stat-number" id="stat-requests">0</div><div class="stat-label">طلبات معلقة</div></div>
+        <div class="stat-card danger"><span class="stat-icon">🔧</span><div class="stat-number" id="stat-maintenance">0</div><div class="stat-label">طلبات صيانة مفتوحة</div></div>
+      </div>
+
+      <h2 style="margin:40px 0 20px;">🟢 غرف متاحة</h2>
+      <div class="grid" id="available-rooms"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div style="font-size:1.4rem;font-weight:900;color:white;">سكن <span style="color:var(--secondary);">الجامعة</span></div>
+        <p>نظام إدارة السكن الجامعي – نسخة تجريبية</p>
+      </div>
+      <div class="footer-col"><h4>روابط</h4><div class="footer-links"><a href="index.html">الرئيسية</a><a href="rooms.html">الغرف</a><a href="students.html">الطلاب</a><a href="requests.html">الطلبات</a><a href="maintenance.html">الصيانة</a></div></div>
+      <div class="footer-col"><h4>معلومات</h4><div class="footer-links"><a href="#">سياسة الخصوصية</a><a href="#">الشروط</a></div></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 نظام السكن الجامعي</span><span>🇸🇦</span></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
